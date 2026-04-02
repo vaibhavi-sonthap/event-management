@@ -1,0 +1,72 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.example:eventmanagementsystem-1 >-----------------
+[INFO] Building eventmanagementsystem-1 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.5:run (default-cli) > test-compile @ eventmanagementsystem-1 >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ eventmanagementsystem-1 ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ eventmanagementsystem-1 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ eventmanagementsystem-1 ---
+[INFO] skip non existing resourceDirectory C:\Users\ADMIN\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\eventmanagementsystem-1\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ eventmanagementsystem-1 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.5:run (default-cli) < test-compile @ eventmanagementsystem-1 <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.5:run (default-cli) @ eventmanagementsystem-1 ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-03-31T13:48:12.081+05:30  INFO 13024 --- [           main] c.e.d.Eventmanagementsystem1Application  : Starting Eventmanagementsystem1Application using Java 17.0.12 with PID 13024 (C:\Users\ADMIN\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\eventmanagementsystem-1\target\classes started by ADMIN in C:\Users\ADMIN\Documents\workspace-spring-tools-for-eclipse-5.1.1.RELEASE\eventmanagementsystem-1)
+2026-03-31T13:48:12.084+05:30  INFO 13024 --- [           main] c.e.d.Eventmanagementsystem1Application  : No active profile set, falling back to 1 default profile: "default"
+2026-03-31T13:48:12.785+05:30  INFO 13024 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-31T13:48:12.951+05:30  INFO 13024 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 144 ms. Found 3 JPA repository interfaces.
+2026-03-31T13:48:13.613+05:30  INFO 13024 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-31T13:48:13.626+05:30  INFO 13024 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-31T13:48:13.626+05:30  INFO 13024 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31T13:48:13.711+05:30  INFO 13024 --- [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1577 ms
+2026-03-31T13:48:13.928+05:30  INFO 13024 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-31T13:48:14.218+05:30  INFO 13024 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:885c6746-683d-457d-bb84-c257175e80c9 user=SA
+2026-03-31T13:48:14.220+05:30  INFO 13024 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-31T13:48:14.255+05:30  INFO 13024 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-31T13:48:14.332+05:30  INFO 13024 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-31T13:48:14.866+05:30  INFO 13024 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-31T13:48:14.955+05:30  INFO 13024 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:885c6746-683d-457d-bb84-c257175e80c9]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 885C6746-683D-457D-BB84-C257175E80C9/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-31T13:48:16.074+05:30  INFO 13024 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-31T13:48:16.172+05:30  INFO 13024 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-31T13:48:16.264+05:30  WARN 13024 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-31T13:48:16.749+05:30  INFO 13024 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-31T13:48:17.083+05:30  INFO 13024 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-31T13:48:17.091+05:30  INFO 13024 --- [           main] c.e.d.Eventmanagementsystem1Application  : Started Eventmanagementsystem1Application in 5.45 seconds (process running for 6.153)
+2026-03-31T13:49:19.883+05:30  INFO 13024 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-31T13:49:19.883+05:30  INFO 13024 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-31T13:49:19.884+05:30  INFO 13024 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms

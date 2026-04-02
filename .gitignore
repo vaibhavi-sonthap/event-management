@@ -1,0 +1,25 @@
+# Maven artifacts
+target/
+*.jar
+*.war
+*.ear
+
+# H2 Database files
+data/
+*.db
+
+# Eclipse files
+.settings/
+.project
+.classpath
+.factorypath
+
+# VS Code files
+.vscode/
+
+# Node modules
+node_modules/
+
+# OS specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+services:
+  # Backend Service (Spring Boot)
+  - type: web
+    name: event-management-backend
+    env: java
+    buildCommand: ./mvnw clean package -DskipTests
+    startCommand: java -jar target/eventmanagementsystem-1-0.0.1-SNAPSHOT.jar
+    envVars:
+      - key: SPRING_DATASOURCE_URL
+        value: jdbc:h2:file:/opt/render/project/data/eventdb;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
+      - key: SPRING_JPA_HIBERNATE_DDL_AUTO
+        value: update
+
+  # Frontend Service (Static Site)
+  - type: web
+    name: event-management-frontend
+    env: static
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          name: event-management-backend
+          type: web
+          property: host
