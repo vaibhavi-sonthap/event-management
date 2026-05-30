@@ -15,7 +15,7 @@ const MyBookings = () => {
         try {
           const response = await api.get(`/bookings/user/${user.id}`);
           setBookings(response.data);
-        } catch (err) {
+        } catch {
           setError('Failed to fetch your bookings. Please try again later.');
         } finally {
           setLoading(false);
@@ -38,7 +38,7 @@ const MyBookings = () => {
           Your Tickets
         </h1>
         <p style={{ color: 'var(--text-secondary)' }}>
-          {bookings.length > 0 
+          {bookings.length > 0
             ? `You have ${bookings.length} confirmed bookings. Scan the QR codes for entry.`
             : "You haven't booked any events yet."}
         </p>
@@ -57,9 +57,9 @@ const MyBookings = () => {
           </Link>
         </div>
       ) : (
-        <div style={{ 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', 
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
           gap: '2rem',
           maxWidth: '1200px',
           margin: '0 auto'
@@ -71,7 +71,7 @@ const MyBookings = () => {
                 <h2 style={{ color: 'white', marginTop: '0.5rem', marginBottom: '0.5rem', fontSize: '1.5rem', background: 'none' }}>
                   {booking.event.title}
                 </h2>
-                
+
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', background: 'rgba(15, 23, 42, 0.5)', padding: '1rem', borderRadius: '12px', marginTop: '1rem' }}>
                   <div>
                     <small style={{ color: 'var(--text-secondary)', display: 'block' }}>Date</small>
@@ -86,10 +86,10 @@ const MyBookings = () => {
 
               <div style={{ paddingTop: '2rem' }}>
                 <div style={{ background: 'white', padding: '0.8rem', display: 'inline-block', borderRadius: '12px', marginBottom: '1rem' }}>
-                  <img 
-                    src={`data:image/png;base64,${booking.qrCodeBase64}`} 
-                    alt="Scan Ticket" 
-                    style={{ width: '130px', height: '130px', display: 'block' }} 
+                  <img
+                    src={`data:image/png;base64,${booking.qrCodeBase64}`}
+                    alt="Scan Ticket"
+                    style={{ width: '130px', height: '130px', display: 'block' }}
                   />
                 </div>
                 <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', margin: 0 }}>

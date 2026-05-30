@@ -27,11 +27,21 @@ public class UserController {
             user.setEmail(user.getUsername() + "@example.com");
         }
         
+        // Default role to USER
+        if (user.getRole() == null || user.getRole().isEmpty()) {
+            user.setRole("USER");
+        }
+        
         try {
             return userRepository.save(user);
         } catch (Exception e) {
             throw new RuntimeException("Registration failed: " + e.getMessage());
         }
+    }
+
+    @GetMapping
+    public java.util.List<User> getAllUsers() {
+        return userRepository.findAll();
     }
 
     @PostMapping("/login")

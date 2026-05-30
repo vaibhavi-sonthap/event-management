@@ -27,7 +27,7 @@ const EventDetails = () => {
         ]);
         setEvent(eventRes.data);
         setBookedSeats(seatsRes.data);
-      } catch (err) {
+      } catch {
         setError('Failed to load event details or seat map.');
       } finally {
         setLoading(false);

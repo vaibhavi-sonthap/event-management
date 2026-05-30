@@ -13,7 +13,7 @@ const Home = () => {
       try {
         const response = await api.get('/events');
         setEvents(response.data);
-      } catch (err) {
+      } catch {
         setError('Failed to fetch upcoming events.');
       } finally {
         setLoading(false);

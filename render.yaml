@@ -3,8 +3,8 @@ services:
   - type: web
     name: event-management-backend
     env: java
-    buildCommand: ./mvnw clean package -DskipTests
-    startCommand: java -jar target/eventmanagementsystem-1-0.0.1-SNAPSHOT.jar
+    buildCommand: cd backend && ./mvnw clean package -DskipTests
+    startCommand: java -jar backend/target/eventmanagementsystem-1-0.0.1-SNAPSHOT.jar
     envVars:
       - key: SPRING_DATASOURCE_URL
         value: jdbc:h2:file:/opt/render/project/data/eventdb;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
